@@ -46,6 +46,8 @@ Before you submit a pull request, check that it meets these guidelines:
 2.  If the pull request adds functionality, the docs should be updated.
 3.  Check <https://github.com/goerz/python_boilerplate/actions> and make sure that the tests pass for all supported Python versions.
 
+Where a commit message says *what* a change does, the pull request description adds *why*: the motivation, the alternatives that were considered and rejected, and the issues the change relates to. If the pull request is intended to resolve an issue, its last line *must* be `Closes #1`, so that GitHub closes the issue when the pull request is merged. See [Closing issues using keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue).
+
 Branching Model
 ---------------
 
@@ -98,7 +100,7 @@ able to complete the sentence "If applied, this commit will <subject>".
 - Bullet points are okay, too, with a hanging indent.
 ~~~
 
-Reference any issue being addressed as e.g. "#1". If the commit closes an issue, state `Closes #1` on the last line so that GitHub closes it automatically. See [Closing issues using keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue).
+A commit message describes *what* the change does, self-contained; it does not reference the issue that prompted it. That context belongs in the pull request description.
 
 Testing
 -------
