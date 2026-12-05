@@ -46,7 +46,7 @@ Before you submit a pull request, check that it meets these guidelines:
 2.  If the pull request adds functionality, the docs should be updated.
 3.  Check <https://github.com/goerz/python_boilerplate/actions> and make sure that the tests pass for all supported Python versions.
 
-Where a commit message says *what* a change does, the pull request description adds *why*: the motivation, the alternatives that were considered and rejected, and the issues the change relates to. If the pull request is intended to resolve an issue, its last line *must* be `Closes #1`, so that GitHub closes the issue when the pull request is merged. See [Closing issues using keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue).
+Commit messages and pull request descriptions follow the guidelines at <https://github.com/goerz/commit-pr-messages>.
 
 Branching Model
 ---------------
@@ -80,27 +80,6 @@ git branch -D 1-title-of-issue
 ~~~
 
 The `--no-ff` option is critical, so that an explicit merge commit is created (especially if you rebased). Summarize the branch's changes in that commit message.
-
-Commit Message Guidelines
--------------------------
-
-Write commit messages according to this template:
-
-~~~ none
-Short (50 chars or less) summary ("subject line")
-
-More detailed explanatory text. Wrap it to 72 characters. The blank
-line separating the summary from the body is critical (unless you omit
-the body entirely).
-
-Write your subject line in the imperative: "Fix bug" and not "Fixed
-bug" or "Fixes bug." A properly formed subject line should always be
-able to complete the sentence "If applied, this commit will <subject>".
-
-- Bullet points are okay, too, with a hanging indent.
-~~~
-
-A commit message describes *what* the change does, self-contained; it does not reference the issue that prompted it. That context belongs in the pull request description.
 
 Testing
 -------
